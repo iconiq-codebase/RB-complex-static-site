@@ -3,14 +3,15 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --hostname 0.0.0.0",
-    "build": "next build",
-    "start": "python3 -m http.server 3000 --directory out",
+    "dev": "node init && next dev --hostname 0.0.0.0",
+    "build": "node init && next build",
+    "start": "node init && python3 -m http.server 3000 --directory out",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "lucide-react": "^1.44.0",
     "next": "latest",
+    "node-fetch": "^3.3.2",
     "react": "latest",
     "react-dom": "latest"
   },
